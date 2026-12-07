@@ -1,0 +1,37 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --font-main: "Pretendard", sans-serif;
+  --font-secondary: "Inter", sans-serif;
+
+  /* Text */
+  --text-main: #f5f3f5;
+  --text-sub: #a4a3ae;
+  --text-point: #dfa5b9;
+
+  /* Background */
+  --bg-main: #101115;
+  --bg-card: #1b1c22;
+  --bg-hover: #25262e;
+
+  /* Brand */
+  --point-pink: #dfa5b9;
+  --point-pink-hover: #c88ea3;
+
+  /* Border */
+  --border-default: #363640;
+
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
